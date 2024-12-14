@@ -1,6 +1,6 @@
 Welcome to the Software-Test-RAG wiki!
 
-# Progress
+### Done
 
 - Created test design document PDF for IMDB and got the source inspection HTML file for the website (14.12.24)
 - Created a preprocessing module for the HTML file (14.12.24)
