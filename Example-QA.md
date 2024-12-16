@@ -1,8 +1,8 @@
 **Note:** Answers are limited to the token count.
 
+## Step 1: Generate Test Scenarios
 
 ***
-
 
 **Q:** "What can be a test scenario in IMPB website about login page?"
 
@@ -77,3 +77,58 @@ Step 4: Watchlist Creation
 
 Step 5: Search and Disc
 
+
+***
+
+
+## Step 2: Generate Code:
+
+
+***
+
+### Baseline Coding Capabilities:
+
+**Q:** """
+Convert these instructions to Java code:
+
+Step 1: User Registration
+1. Go to the IMPb website and click on the Sign Up button.
+2. Fill in the registration form with valid information, including email address, username, and password.
+3. Click on the Create Account button to complete the registration process.
+
+Step 2: User Profile Creation
+1. After registration, the user should be redirected to their profile page.
+2. On the profile page, the user should be able to view their profile information, including their username, email address, and a brief description of their watchlist.
+3. The user should also be able to edit their profile information, including their username and email address.
+""";
+
+**A:** Here is the Java code for the instructions provided:
+
+Step 1: User Registration
+
+[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Create a registration form with email, username, and password fields
+Form registrationForm = new Form();
+registrationForm.addTextField("email", "Enter your email address");
+registrationForm.addTextField("username", "Enter your username");
+registrationForm.addPasswordField("password", "Enter your password");
+
+[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Add a create account button
+registrationForm.addSubmitButton("Create Account");
+
+[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Handle form submission
+registrationForm.addEventListener(new FormListener() {
+    @Override
+    public void handleFormSubmission(Form form) {
+        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Get the email, username, and password from the form
+        String email = form.getEmail();
+        String username = form.getUsername();
+        String password = form.getPassword();
+
+        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Validate the form data
+        if (email.isEmpty() || username.isEmpty() || password.isEmpty()) {
+            form.setError("All fields are required");
+            return;
+        }
+
+        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Create a new user and save the data to the database
+        User user =
