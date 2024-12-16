@@ -18,3 +18,62 @@
 8. Password reset: Test that a user can reset their password using the "Forgot password" feature.
 9. Email verification: Test that the system sends a verification email to the user's registered email address.
 10. Two-factor authentication: Test that the system supports two-factor authentication and
+
+
+***
+
+
+**Q:** "Generate different test scenarios for IMDB web page"
+
+**A:** Test Scenario 1: Search Functionality
+
+* Enter a random keyword in the search bar
+* Click on the search button
+* Verify that the search results display a list of relevant movies, TV shows, and celebrities
+* Test for different search queries and verify that the results are accurate and relevant
+
+Test Scenario 2: Movie/TV Show Details Page
+
+* Navigate to a specific movie or TV show details page
+* Verify that the page displays information such as title, release date, cast, crew, and plot summary
+* Test for different types of movies and TV shows and verify that the information is accurate and consistent
+
+Test Scenario 3: User Profile and Watchlist
+
+* Create a user profile and add movies/TV shows to the watchlist
+* Verify that the watchlist is displayed correctly and that the user can remove items from the watchlist
+* Test for different user actions and verify that the system responds correctly
+
+Test Scenario 4: Movie/TV Show Ratings and Reviews
+
+* Rate a movie or TV show and leave a review
+* Verify that the rating and review are displayed on the details page and
+
+
+***
+
+
+**Q:** "Generate a test flow for User Profile and Watchlist features in IMDB website, explain step by step"
+
+**A:** Step 1: User Registration
+* Go to the IMDb website and click on the "Sign Up" button.
+* Enter the required information such as email address, username, and password.
+* Click on the "Create Account" button.
+
+Step 2: Login
+* Go to the IMDb website and click on the "Login" button.
+* Enter the registered email address and password.
+* Click on the "Login" button.
+
+Step 3: Profile Creation
+* After successful login, the user should be redirected to their profile page.
+* The profile page should display the user's name, profile picture, and watchlist.
+* The user should be able to edit their profile information, including their name, profile picture, and bio.
+
+Step 4: Watchlist Creation
+* The user should be able to add movies and TV shows to their watchlist by clicking on the "Add to Watchlist" button.
+* The watchlist should be displayed on the user's profile page, and the user should be able to edit the list.
+* The user should also be able to remove titles from their watchlist.
+
+Step 5: Search and Disc
+
