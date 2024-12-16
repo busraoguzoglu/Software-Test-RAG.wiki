@@ -105,3 +105,6 @@ Step 2: User Profile Creation
 **A:** 
 
 ![image](https://github.com/user-attachments/assets/b142c681-9a59-4fa2-ade3-d681b9a397d8)
+
+
+### Coding with Playwright Documentation RAG:
