@@ -104,7 +104,35 @@ Step 2: User Profile Creation
 
 **A:** 
 
-![image](https://github.com/user-attachments/assets/b142c681-9a59-4fa2-ade3-d681b9a397d8)
+Step 1: User Registration
 
+```java
+//Create a registration form with email, username, and password fields
+Form registrationForm = new Form();
+registrationForm.addTextField("email", "Enter your email address");
+registrationForm.addTextField("username", "Enter your username");
+registrationForm.addPasswordField("password", "Enter your password");
+
+//Add a create account button
+registrationForm.addSubmitButton("Create Account");
+
+//Handle form submission
+registrationForm.addEventListener(new FormListener() {
+    @Override
+    public void handleFormSubmission(Form form) {
+        //Get the email, username, and password from the form
+        String email = form.getEmail();
+        String username = form.getUsername();
+        String password = form.getPassword();
+
+        //Validate the form data
+        if (email.isEmpty() || username.isEmpty() || password.isEmpty()) {
+            form.setError("All fields are required");
+            return;
+        }
+
+        //Create a new user and save the data to the database
+        User user =
+```
 
 ### Coding with Playwright Documentation RAG:
