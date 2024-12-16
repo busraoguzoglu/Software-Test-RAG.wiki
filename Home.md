@@ -1,5 +1,7 @@
 Welcome to the Software-Test-RAG wiki!
 
+Example Results can be seen here: [Example QA](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA)
+
 ### Done
 
 - Created test design document PDF for IMDB and got the source inspection HTML file for the website (14.12.24)
