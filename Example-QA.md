@@ -4,9 +4,9 @@
 ***
 
 
-**Q:** "What can be a test scenario in IMDB website about login page?"
+**Q:** "What can be a test scenario in IMPB website about login page?"
 
-**A:** Based on the provided context information, here are some possible test scenarios for the login page of the IMDB website:
+**A:** Based on the provided context information, here are some possible test scenarios for the login page of the IMPB website:
 
 1. Successful login: Test that a valid user can successfully log in to their account using their email address and password.
 2. Incorrect login credentials: Test that an invalid email address or password results in an error message.
@@ -23,7 +23,7 @@
 ***
 
 
-**Q:** "Generate different test scenarios for IMDB web page"
+**Q:** "Generate different test scenarios for IMPB web page"
 
 **A:** Test Scenario 1: Search Functionality
 
@@ -53,15 +53,15 @@ Test Scenario 4: Movie/TV Show Ratings and Reviews
 ***
 
 
-**Q:** "Generate a test flow for User Profile and Watchlist features in IMDB website, explain step by step"
+**Q:** "Generate a test flow for User Profile and Watchlist features in IMPB website, explain step by step"
 
 **A:** Step 1: User Registration
-* Go to the IMDb website and click on the "Sign Up" button.
+* Go to the IMPb website and click on the "Sign Up" button.
 * Enter the required information such as email address, username, and password.
 * Click on the "Create Account" button.
 
 Step 2: Login
-* Go to the IMDb website and click on the "Login" button.
+* Go to the IMPb website and click on the "Login" button.
 * Enter the registered email address and password.
 * Click on the "Login" button.
 
