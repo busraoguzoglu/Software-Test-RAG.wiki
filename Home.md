@@ -9,6 +9,7 @@ Example Results can be seen here: [Example QA](https://github.com/busraoguzoglu/
 - Pushed the first version of RAG system 
 - Tested the initial system for code generation -> it cannot generate any code as is
 - Generated different test scenarios using the Llama.cpp based RAG system.
+- Added documentation for Playwright and tested code generation from given outputs.
 
 
 ### TODO
@@ -18,4 +19,4 @@ Example Results can be seen here: [Example QA](https://github.com/busraoguzoglu/
 
 ### Future Iterations
 
-- Integrating a "code generator" module to the system (Agentic or seperate module)
+- Integrating a "code generator" module to the system (Agentic or seperate module, instead of calling LLM double)
