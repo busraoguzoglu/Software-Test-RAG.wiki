@@ -136,3 +136,41 @@ registrationForm.addEventListener(new FormListener() {
 ```
 
 ### Coding with Playwright Documentation RAG:
+
+**Q:** """
+Convert these instructions to Playwright testing code:
+
+Step 1: User Registration
+1. Go to the IMPb website and click on the Sign Up button.
+2. Fill in the registration form with valid information, including email address, username, and password.
+3. Click on the Create Account button to complete the registration process.
+
+Step 2: User Profile Creation
+1. After registration, the user should be redirected to their profile page.
+2. On the profile page, the user should be able to view their profile information, including their username, email address, and a brief description of their watchlist.
+3. The user should also be able to edit their profile information, including their username and email address.
+""";
+
+**A:** Here is the Playwright testing code for the given instructions:
+```java
+const { test, expect } = require('playwright-test');
+
+test('User Registration', async ({ page }) => {
+
+//Step 1: Go to the IMPb website and click on the Sign Up button
+await page.goto('https://example.com/sign-up');
+await expect(page).toHaveSelector('button[type="submit"]');
+
+//Step 2: Fill in the registration form with valid information
+await page.fill('input[name="username"]', 'testuser');
+await page.fill('input[name="email"]', 'testuser@example.com');
+await page.fill('input[name="password"]', 'password123');
+
+//Step 3: Click on the Create Account button to complete the registration process
+await page.click('button[type="submit"]');
+
+//Step 4: Verify that the user is redirected to their profile page
+await expect(page).toHaveUrl('https://example.com/profile');
+
+//Step 5: Verify that the user's profile information
+```
