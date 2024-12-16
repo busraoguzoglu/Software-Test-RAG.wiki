@@ -1,12 +1,12 @@
-Note: Answers are limited to the token count.
+**Note:** Answers are limited to the token count.
 
 
 ***
 
 
-Q: "What can be a test scenario in IMDB website about login page?"
+**Q:** "What can be a test scenario in IMDB website about login page?"
 
-A: Based on the provided context information, here are some possible test scenarios for the login page of the IMDB website:
+**A:** Based on the provided context information, here are some possible test scenarios for the login page of the IMDB website:
 
 1. Successful login: Test that a valid user can successfully log in to their account using their email address and password.
 2. Incorrect login credentials: Test that an invalid email address or password results in an error message.
