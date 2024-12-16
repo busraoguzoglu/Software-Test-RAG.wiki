@@ -106,29 +106,29 @@ Step 2: User Profile Creation
 
 Step 1: User Registration
 
-[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Create a registration form with email, username, and password fields
-Form registrationForm = new Form();
-registrationForm.addTextField("email", "Enter your email address");
-registrationForm.addTextField("username", "Enter your username");
-registrationForm.addPasswordField("password", "Enter your password");
+`[//]Create a registration form with email, username, and password fields`
+`Form registrationForm = new Form();`
+`registrationForm.addTextField("email", "Enter your email address");`
+`registrationForm.addTextField("username", "Enter your username");`
+`registrationForm.addPasswordField("password", "Enter your password");`
 
-[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Add a create account button
-registrationForm.addSubmitButton("Create Account");
+`[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Add a create account button`
+`registrationForm.addSubmitButton("Create Account");`
 
-[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Handle form submission
-registrationForm.addEventListener(new FormListener() {
-    @Override
-    public void handleFormSubmission(Form form) {
-        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Get the email, username, and password from the form
-        String email = form.getEmail();
-        String username = form.getUsername();
-        String password = form.getPassword();
+`[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Handle form submission`
+`registrationForm.addEventListener(new FormListener() {`
+    `@Override`
+    `public void handleFormSubmission(Form form) {`
+        `[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Get the email, username, and password from the form`
+        `String email = form.getEmail();`
+        `String username = form.getUsername();`
+        `String password = form.getPassword();`
 
-        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Validate the form data
-        if (email.isEmpty() || username.isEmpty() || password.isEmpty()) {
-            form.setError("All fields are required");
-            return;
-        }
+        `[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Validate the form data`
+        `if (email.isEmpty() || username.isEmpty() || password.isEmpty()) {`
+            `form.setError("All fields are required");`
+            `return;`
+        `}`
 
-        [//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Create a new user and save the data to the database
-        User user =
+        `[//](https://github.com/busraoguzoglu/Software-Test-RAG/wiki/Example-QA/_edit) Create a new user and save the data to the database`
+        `User user =`
