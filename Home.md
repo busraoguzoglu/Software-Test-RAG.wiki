@@ -5,7 +5,7 @@ Welcome to the Software-Test-RAG wiki!
 - Created test design document PDF for IMDB and got the source inspection HTML file for the website (14.12.24)
 - Created a preprocessing module for the HTML file (14.12.24)
 - Pushed the first version of RAG system (14.12.24)
-
+- Tested the initial system for code generation -> it cannot generate any code as is (16.12.24)
 
 
 ### TODO
